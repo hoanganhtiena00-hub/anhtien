@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoàng Anh Tiến - Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HOÀNG ANH TIẾN</h1>
+    <p>Sinh viên An ninh mạng</p>
+    <p>📞 0867702238 | 📧 hoanganhtiena00@gmail.com</p>
+    <p>📍 Đà Nẵng, Việt Nam</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>🎯 Mục tiêu nghề nghiệp</h2>
+        <p>
+            Là sinh viên năm nhất ngành An ninh mạng tại Đại học Duy Tân,
+            tôi mong muốn phát triển trong lĩnh vực bảo mật thông tin và trở thành chuyên gia an ninh mạng.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🎓 Học vấn</h2>
+        <p><b>Đại học Duy Tân</b> (2025 - 2026)</p>
+        <p>Ngành: An ninh mạng</p>
+        <p>GPA: 3.97 / 4.0</p>
+
+        <br>
+
+        <p><b>THPT Phan Đăng Lưu</b> (2022 - 2025)</p>
+        <p>Tốt nghiệp loại Giỏi</p>
+    </div>
+
+    <div class="card">
+        <h2>💻 Kinh nghiệm & Dự án</h2>
+        <ul>
+            <li>Học Cybersecurity (Coursera)</li>
+            <li>TryHackMe, HackTheBox</li>
+            <li>Xây dựng Home Lab (Firewall, IDS/IPS)</li>
+            <li>CLB An ninh mạng Duy Tân</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>⚡ Kỹ năng</h2>
+        <ul>
+            <li>Linux / Windows Server</li>
+            <li>Python, C++, HTML</li>
+            <li>Tư duy logic</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🌍 Ngoại ngữ</h2>
+        <p>Tiếng Việt: Bản ngữ</p>
+        <p>Tiếng Anh: B1 (IELTS 5.5)</p>
+    </div>
+
+    <div class="card">
+        <h2>📜 Chứng chỉ</h2>
+        <p>Cybersecurity Level 1</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Hoàng Anh Tiến</p>
+</footer>
+
+</body>
+</html>
